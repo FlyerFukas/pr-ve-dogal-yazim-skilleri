@@ -1,0 +1,30 @@
+dogal-yazim skill'i: kaynaklar (Firecrawl ile 18 Aralık 2026'da okundu)
+
+1. Paul Graham, "Write Like You Talk" - https://paulgraham.com/talk.html
+   Yazarken resmî ve karmaşık dile kaymak okuru uzaklaştırır; konuşur gibi yaz, taslağı "bunu arkadaşıma böyle söyler miydim" diye revize et.
+
+2. Paul Graham, "Write Simply" - https://paulgraham.com/simply.html
+   Sıradan kelime ve basit cümle okurun zihinsel yükünü azaltır, fikrin gerçekten derin olup olmadığını da gösterir.
+
+3. Digital.gov Plain Language Guide, "Writing" - https://digital.gov/guides/plain-language/writing
+   Etken çatı (kim ne yaptı görünsün), şimdiki zaman, gizli fiillerden kaçınma (fiili isme gömmeme: "katkıda bulunmak" yerine "katılmak"), kısa bölümler.
+
+4. Knowadays, "Rhythm in Writing: How to Get It Right" (2023) - https://knowadays.com/blog/rhythm-in-writing-how-to-get-it-right/
+   Ritim için cümle uzunluğunu değiştir, noktalama ile tempo kur, geçiş kelimeleriyle bağla, sesli oku.
+
+5. Wikipedia, "Signs of AI writing" (2026-12 sürümü) - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+   Negative parallelism ("X değil"), rule of three, superficial analysis (önem cümlesi), inline-header vertical lists (etiket başlıklı liste), outline-like conclusions; ayrıca "Signs of human writing" bölümü.
+
+6. ABP Live, "Too Much AI Slop On LinkedIn? Users Are Turning To Messy, Human Posts For Better Reach" - https://news.abplive.com/technology/linkedin-ai-content-slop-human-post-language-return-spam-1856172
+   Pangram verisi: uzun LinkedIn gönderilerinin yaklaşık %41'i, kısa gönderilerin %30'u YZ ürünü. FlightStory (Steven Bartlett) gönderilerini tamamen elle yazmaya döndü, küçük kusurları bilerek düzeltmiyor.
+
+7. HyperClapper, "How to Use ChatGPT for LinkedIn Without Sounding Like a Bot" (2026-10) - https://www.hyperclapper.com/blog-posts/how-to-use-chatgpt-for-linkedin-without-sounding-like-a-bot
+   İnsan sesli gönderi gerçek ve somut bir hikâyeyle başlar; YZ taslağına yazarın kendi anekdotu ve görüşü eklenmeden yayımlanmaz.
+
+8. Sorumatix, "Konuşma dili ile yazı dili arasındaki farklar" - https://www.sorumatix.com/blog/konusma-dili-ile-yazi-dili-arasindaki-farklar.html
+   Konuşma dili daha sade kelime ve daha gevşek yapı kullanır; yazıda ton ve beden dili olmadığı için bağlaçlar ve sıra anlamı taşımalı.
+
+9. Gary Provost, "100 Ways to Improve Your Writing" (1985), "This sentence has five words" paragrafı: kısa cümle dizisinin tekdüzeliği, uzunluk değiştikçe metnin "müziği".
+
+İç dayanak: yz-iz-denetimi skill'i (~/.claude/skills/yz-iz-denetimi/), ölçüler ve eşikler oradan.
+İlk uygulama: MSGSÜ Failure & Resistance LinkedIn gönderisi

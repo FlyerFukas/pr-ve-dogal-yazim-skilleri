@@ -1,0 +1,29 @@
+pr-yazim skill'i: kaynaklar (Firecrawl ile 18 Aralık 2026'da okundu)
+
+1. Purdue OWL, "The Inverted Pyramid" - https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/the_inverted_pyramid.html
+   En önemli bilgi başta, önemi azalan ayrıntı sonra; giriş paragrafında 5W (kim, ne, ne zaman, nerede, neden). Kökeni telgraf; editörün sondan kesebilmesini sağlar. Eleştirisi: katı yapı, okur bağını zayıflatabilir; bu yüzden süreç bölümü anlatı olarak yazılır.
+
+2. PRSA Jobs, "How to Write a Press Release That Actually Gets Published" (2026) - https://jobs.prsa.org/career-resources/finding-talent-10/how-to-write-a-press-release-that-actually-gets-published-377
+   İlk paragraf 5W'yi 50-75 kelimede vermeli; gövde ters piramit sırasıyla destekleyici bilgi.
+
+3. Brilliance PR, "The theory of news values" - https://brilliancepr.ch/en/die-theorie-der-newswerte/
+   Galtung ve Ruge modeli: eşik, ilgi, beklenmedik olma, sıklık, sadelik, çatışma, olumsuzluk, öne çıkan kişi ve kurumlar. Ayrıca gazetecilikteki yedi ölçüt: güncellik, etki, yakınlık, nadirlik, yenilik, öne çıkma, insan ilgisi (Quizlet "7 Pillars of Newsworthiness" özeti).
+
+4. Aeon, "10 Best Press Release Samples: Templates and Examples That Get Results" (2025) - https://project-aeon.com/blogs/10-best-press-release-samples-templates-and-examples-that-get-results
+   Başlık neden önemli olduğunu hemen söylemeli, açık ve ilgi çekici olmalı ama clickbait olmamalı; duyuru türüne göre (ürün, kurum, etkinlik, kriz) yapı değişir; görsel/multimedya metni tamamlar; başarı ölçüsü: medya anılması, trafik, sosyal etkileşim.
+
+5. Cleverly, "How the LinkedIn Algorithm Works in 2026" - https://www.cleverly.co/blog/linkedin-algorithm
+   Akış dört adım: aday içerik, kalite/güvenlik denetimi, kişisel ilgi tahmini, sıralama. 2026 değişiklikleri: okuma süresi ve anlamlı etkileşim kritik; kişisel profiller kurum sayfalarından daha çok erişiyor; satış dili cezalandırılıyor, özgünlük öne çıkıyor; paylaşım zamanı önemli.
+
+6. HyperClapper, "LinkedIn Algorithm Changes 2026" - https://www.hyperclapper.com/blog-posts/linkedin-algorithm-changes-2026-the-complete-guide-to-growing-reach-leads-and-authority-under-the-new-ai-driven-system
+   Ağ tabanlı dağıtımdan ilgi tabanlı dağıtıma geçiş; yorum kalitesi kritik, kısa genel yorumlar değersiz; gövdedeki dış bağlantı cezalandırılıyor; belge (karusel), dikey video ve tıklama gerektirmeyen gönderiler iyi performans gösteriyor; hashtag fazlasının faydası az.
+
+7. Sortlist, "PESO Model: What It Can Bring to Marketing and PR" - https://www.sortlist.co.uk/blog/peso-model/
+   Gini Dietrich, Spin Sucks (2014): paid, earned, shared, owned kanallarını birlikte planlama.
+
+8. LinkedIn akış görünümü: gönderinin yaklaşık ilk 200 karakteri "daha fazlasını gör"den önce görünür (marketing:content-creation skill'i: ilk kesim için 1.300 karakter tatlı nokta).
+
+9. commerce-digital skill'i, ortak etik çerçeve: gerçek olguyu görünür kılmak meşru, olmayanı var göstermek değil ("tek", "ilk" iddiaları doğrulanmalı).
+
+Birlikte kullanılan: dogal-yazim (dil), yz-iz-denetimi (ölçüm).
+İlk uygulama: MSGSÜ Failure & Resistance LinkedIn gönderisi
