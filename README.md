@@ -1,19 +1,31 @@
-# PR ve doğal yazım skill'leri
+# pr-ve-dogal-yazim-skilleri
 
-**Duyuruyu en önemli haberle açan, bunu yaparken yazarın kendi sesini koruyan iki Claude Code skill'i. Türkçe metinler için yazıldı.** · [English](README.en.md)
+<p align="center">
+  <img src=".github/kapak.png" alt="The same LinkedIn post before and after: the news moves to the first line" width="100%">
+</p>
 
-Bir LinkedIn gönderimi kısaltırken metin robot gibi okunmaya başladı, asıl haber de üçüncü paragrafta kalmıştı. Bu iki skill o gönderiden çıktı. Dört sürümün hepsi [ornek/](ornek/linkedin-msgsu-fanzin/) klasöründe duruyor, farkı kendin okuyabilirsin.
+<p align="center"><b>Two Claude Code skills for Turkish text: put the news first, keep the writer&#39;s own voice.</b></p>
 
-| Sürüm | Ne oldu? |
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-0b2545" alt="license: PolyForm Noncommercial"></a>
+  <a href="#what-is-inside"><img src="https://img.shields.io/badge/Claude%20Code-2%20skills-D97757" alt="Claude Code: 2 skills"></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/language-Turkish-0b2545" alt="language: Turkish"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> · <a href="#what-is-inside">What is inside</a> · <a href="ornek/linkedin-msgsu-fanzin/">Before and after</a> · <a href="README.tr.md">Türkçe</a>
+</p>
+
+I was shortening a LinkedIn post of mine and it began to read like a robot, with the actual news buried in the third paragraph. These skills came out of fixing that post. All four versions are in [ornek/](ornek/linkedin-msgsu-fanzin/) (in Turkish), with people's names replaced by placeholders.
+
+| Version | What changed |
 |---|---|
-| [1. Benim metnim](ornek/linkedin-msgsu-fanzin/1_yazarin_surumu_2958.txt) | İçerik tam, haber üçüncü paragrafta |
-| [2. Yalnız kısaltılmış](ornek/linkedin-msgsu-fanzin/2_kirpilmis_robotik_2207.txt) | Kısaldı ama robotik bir dile döndü |
-| [3. dogal-yazim ile](ornek/linkedin-msgsu-fanzin/3_dogal_yazim_2363.txt) | Ses geri geldi, liste anlatıya dönüştü |
-| [4. pr-yazim ile](ornek/linkedin-msgsu-fanzin/4_pr_yazim_son_2445.txt) | Haber ilk satıra çıktı |
+| 1. My draft | Complete, but the news sits in paragraph three |
+| 2. Only shortened | Shorter, and robotic |
+| 3. With `dogal-yazim` | My voice is back and the list became a story |
+| 4. With `pr-yazim` | The news is in the first line |
 
-Örnekteki kişi adlarını yer tutucuyla değiştirdim.
-
-## Kurulum
+## Install
 
 ```powershell
 git clone --recurse-submodules https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri.git
@@ -21,19 +33,17 @@ cd pr-ve-dogal-yazim-skilleri
 powershell -ExecutionPolicy Bypass -File kur.ps1
 ```
 
-`kur.ps1` klasörleri `%USERPROFILE%\.claude\skills\` altına kopyalar, aynı adlı skill varsa dosyalarının üzerine yazar. Mac ya da Linux'ta klasörleri `~/.claude/skills/` altına elle kopyala. Sonra yeni bir oturumda "bu duyuruyu pr-yazim ile düzenle" demen yeterli.
+The script copies the folders into `%USERPROFILE%\.claude\skills\` and overwrites files of skills with the same name. On Mac or Linux, copy them into `~/.claude/skills/` by hand.
 
-## İçinde ne var?
+## What is inside
 
-- [`pr-yazim`](pr-yazim/SKILL.md): hangi bilginin haber olduğunu seçer ve ilk satıra taşır. LinkedIn gönderisi, basın bülteni ve kısa duyuru şablonları var.
-- [`dogal-yazim`](dogal-yazim/SKILL.md): önce senin cümle uzunluğunu ve kelimelerini çıkarır, metni ona göre düzeltir.
-- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi): sonucu ölçer. Ayrı depoda, alt modül olarak gelir.
-- [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills): ikna psikolojisi ve etik sınırları. Bu da alt modül.
+- [`pr-yazim`](pr-yazim/SKILL.md) picks the newsworthy fact and moves it to the top. It has templates for LinkedIn posts, press releases and short notices.
+- [`dogal-yazim`](dogal-yazim/SKILL.md) (natural writing) first studies your sentence length and word choice, then edits to match.
+- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi) measures signs of AI writing in the result. Submodule.
+- [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills) covers persuasion psychology and its ethical limits. Submodule.
 
-## Dayandığı kaynaklar
+The skill files are written in Turkish. Sources are listed in the `KAYNAKLAR.txt` next to each skill.
 
-Her skill'in yanında `KAYNAKLAR.txt` var. Başlıcaları Purdue OWL (ters piramit), Galtung ve Ruge (haber değeri), Paul Graham'ın yazı üstüne denemeleri ve Wikipedia'nın "Signs of AI writing" sayfası. LinkedIn algoritmasıyla ilgili notlar sektör rehberlerinden geliyor, LinkedIn'in resmi belgesi değil.
+## Licence
 
-## Lisans
-
-Kişisel kullanım, araştırma ve eğitim ücretsiz ([PolyForm Noncommercial 1.0.0](LICENSE)). Şirket ya da ajans işinde kullanmak için [COMMERCIAL.md](COMMERCIAL.md).
+Free for personal use, research and education under [PolyForm Noncommercial 1.0.0](LICENSE). Company or agency use needs a licence, see [COMMERCIAL.md](COMMERCIAL.md).
