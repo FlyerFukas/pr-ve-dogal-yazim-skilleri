@@ -1,0 +1,35 @@
+# PR and natural writing skills for Claude Code
+
+**Two Claude Code skills for Turkish text: one opens an announcement with the real news, the other keeps the writer's own voice.** · [Türkçe](README.md)
+
+I was shortening a LinkedIn post of mine and it began to read like a robot, with the actual news buried in the third paragraph. These skills came out of fixing that post. All four versions are in [ornek/](ornek/linkedin-msgsu-fanzin/) (in Turkish), with people's names replaced by placeholders.
+
+| Version | What changed |
+|---|---|
+| 1. My draft | Complete, but the news sits in paragraph three |
+| 2. Only shortened | Shorter, and robotic |
+| 3. With `dogal-yazim` | My voice is back and the list became a story |
+| 4. With `pr-yazim` | The news is in the first line |
+
+## Install
+
+```powershell
+git clone --recurse-submodules https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri.git
+cd pr-ve-dogal-yazim-skilleri
+powershell -ExecutionPolicy Bypass -File kur.ps1
+```
+
+The script copies the folders into `%USERPROFILE%\.claude\skills\` and overwrites files of skills with the same name. On Mac or Linux, copy them into `~/.claude/skills/` by hand.
+
+## What is inside
+
+- [`pr-yazim`](pr-yazim/SKILL.md) picks the newsworthy fact and moves it to the top. It has templates for LinkedIn posts, press releases and short notices.
+- [`dogal-yazim`](dogal-yazim/SKILL.md) (natural writing) first studies your sentence length and word choice, then edits to match.
+- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi) measures signs of AI writing in the result. Submodule.
+- [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills) covers persuasion psychology and its ethical limits. Submodule.
+
+The skill files are written in Turkish. Sources are listed in the `KAYNAKLAR.txt` next to each skill.
+
+## Licence
+
+Free for personal use, research and education under [PolyForm Noncommercial 1.0.0](LICENSE). Company or agency use needs a licence, see [COMMERCIAL.md](COMMERCIAL.md).

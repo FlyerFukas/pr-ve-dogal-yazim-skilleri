@@ -66,7 +66,6 @@ Yazar kendini ilk satırda özne yapabilir ("…katıldık", "…sergilendi") am
 - Duyuru görselsiz yayımlanmaz (Aeon: multimedya metni tamamlar).
 - **İlk görsel** haberi kanıtlar ya da insanı gösterir: kişinin çalışırken fotoğrafı, eserin kendisi ya da etkinlik alanı. Logo ilk görsel olmaz.
 - Sıra: insan/eser → toplu çıktı → kanıt (künye, duvar yazısı, sertifika) → logolar.
-- Görseldeki metin okunacaksa birleşik OCR sistemi önerilebilir (Music\OCR).
 
 ## 7. LinkedIn dağıtım sinyalleri (2026)
 

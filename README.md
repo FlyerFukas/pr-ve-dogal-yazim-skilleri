@@ -1,27 +1,17 @@
 # PR ve doğal yazım skill'leri
 
-Claude Code için Türkçe yazım skill'leri: bir duyuruyu **haber değeri en yüksek bilgiyle açan**, yazarın **kendi sesini koruyan** ve sonucu **YZ izi açısından ölçen** bir akış.
+**Duyuruyu en önemli haberle açan, bunu yaparken yazarın kendi sesini koruyan iki Claude Code skill'i. Türkçe metinler için yazıldı.** · [English](README.en.md)
 
-İlk kez bir LinkedIn gönderisinde kullanıldı: MSGSÜ öğrencilerinin 16. Uluslararası İllüstrasyon Araştırmaları Sempozyumu'na (Plymouth, 2026) katılımı. Örnek klasöründe dört sürüm adım adım duruyor.
+Bir LinkedIn gönderimi kısaltırken metin robot gibi okunmaya başladı, asıl haber de üçüncü paragrafta kalmıştı. Bu iki skill o gönderiden çıktı. Dört sürümün hepsi [ornek/](ornek/linkedin-msgsu-fanzin/) klasöründe duruyor, farkı kendin okuyabilirsin.
 
-## İçindekiler
+| Sürüm | Ne oldu? |
+|---|---|
+| [1. Benim metnim](ornek/linkedin-msgsu-fanzin/1_yazarin_surumu_2958.txt) | İçerik tam, haber üçüncü paragrafta |
+| [2. Yalnız kısaltılmış](ornek/linkedin-msgsu-fanzin/2_kirpilmis_robotik_2207.txt) | Kısaldı ama robotik bir dile döndü |
+| [3. dogal-yazim ile](ornek/linkedin-msgsu-fanzin/3_dogal_yazim_2363.txt) | Ses geri geldi, liste anlatıya dönüştü |
+| [4. pr-yazim ile](ornek/linkedin-msgsu-fanzin/4_pr_yazim_son_2445.txt) | Haber ilk satıra çıktı |
 
-| Klasör | Ne yapar | Durum |
-|---|---|---|
-| [`pr-yazim/`](pr-yazim/SKILL.md) | Ters piramit: en önemli haber ilk satırda, kim-ne-nerede-ne zaman ilk blokta. Haber değeri ölçütleri, başlık, alıntı, görsel sırası, LinkedIn 2026 dağıtım sinyalleri, PESO yayılım planı, basın bülteni şablonu. | Bu depoda |
-| [`dogal-yazim/`](dogal-yazim/SKILL.md) | Robotik dili (kesik cümle, etiketli liste, şeyi özne yapma, duyuru cümlesi) yazarın kendi sesine çevirir. Önce yazarın cümle uzunluğunu ve kelimelerini çıkarır. | Bu depoda |
-| [`yz-iz-denetimi/`](https://github.com/FlyerFukas/yz-iz-denetimi) | YZ izlerini ölçer: kalıp, ritim, üslup benzerliği, önceki metinlerle kıyas; .docx rapor. | Alt modül |
-| [`commerce-digital-skills/`](https://github.com/FlyerFukas/commerce-digital-skills) | Ürün ve ikna psikolojisi (Cialdini, Kahneman, Eyal, Ariely, Sutherland). Buradan etik çerçeve: gerçek olguyu görünür kıl, olmayanı var gösterme. | Alt modül |
-| `marketing:content-creation` | LinkedIn gönderi yapısı, ilk satırın önemi. Anthropic'in marketing eklentisinde; bu depoya kopyalanmadı. | Dış eklenti |
-
-## Akış
-
-```
-olgular  ->  pr-yazim      (ne önce söylenir: haber değeri, ters piramit)
-         ->  dogal-yazim   (nasıl söylenir: yazarın sesi, akan cümle)
-         ->  yz-iz-denetimi (ölç: iz düzeyi DÜŞÜK, üslup benzerliği >= 0,90)
-         ->  önceki sürümle içerik karşılaştırması, kırpma en alttan
-```
+Örnekteki kişi adlarını yer tutucuyla değiştirdim.
 
 ## Kurulum
 
@@ -31,19 +21,19 @@ cd pr-ve-dogal-yazim-skilleri
 powershell -ExecutionPolicy Bypass -File kur.ps1
 ```
 
-`kur.ps1` skill klasörlerini `%USERPROFILE%\.claude\skills\` altına kopyalar. Claude Code yeni oturumda skill'leri adlarıyla görür (`pr-yazim`, `dogal-yazim`, `yz-iz-denetimi`, `commerce-digital`...).
+`kur.ps1` klasörleri `%USERPROFILE%\.claude\skills\` altına kopyalar, aynı adlı skill varsa dosyalarının üzerine yazar. Mac ya da Linux'ta klasörleri `~/.claude/skills/` altına elle kopyala. Sonra yeni bir oturumda "bu duyuruyu pr-yazim ile düzenle" demen yeterli.
 
-## Örnek: dört sürüm
+## İçinde ne var?
 
-`ornek/linkedin-msgsu-fanzin/`
+- [`pr-yazim`](pr-yazim/SKILL.md): hangi bilginin haber olduğunu seçer ve ilk satıra taşır. LinkedIn gönderisi, basın bülteni ve kısa duyuru şablonları var.
+- [`dogal-yazim`](dogal-yazim/SKILL.md): önce senin cümle uzunluğunu ve kelimelerini çıkarır, metni ona göre düzeltir.
+- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi): sonucu ölçer. Ayrı depoda, alt modül olarak gelir.
+- [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills): ikna psikolojisi ve etik sınırları. Bu da alt modül.
 
-| Dosya | Ne öğretir |
-|---|---|
-| `1_yazarin_surumu_2958.txt` | Yazarın kendi metni: içerik tam, ama haber 3. paragrafta, bazı yerler uzun. |
-| `2_kirpilmis_robotik_2207.txt` | Yalnız kırpma ve netleştirme: kısaldı ama robotikleşti (kesik açılış, "Süreç üç adımda ilerledi:", etiketli numaralı liste). Bu, `dogal-yazim`'in neden yazıldığını gösterir. |
-| `3_dogal_yazim_2363.txt` | `dogal-yazim` ile: yazarın sesi geri geldi, liste anlatıya döndü. Üslup benzerliği 0,90. |
-| `4_pr_yazim_son_2445.txt` | `pr-yazim` ile: sempozyum haberi ilk satırda, 64 kelimelik giriş bloğu, sonra ders ve süreç, en sonda yazarın kendisi. Son hâl. |
+## Dayandığı kaynaklar
 
-## Kaynaklar
+Her skill'in yanında `KAYNAKLAR.txt` var. Başlıcaları Purdue OWL (ters piramit), Galtung ve Ruge (haber değeri), Paul Graham'ın yazı üstüne denemeleri ve Wikipedia'nın "Signs of AI writing" sayfası. LinkedIn algoritmasıyla ilgili notlar sektör rehberlerinden geliyor, LinkedIn'in resmi belgesi değil.
 
-Her skill'in yanında `KAYNAKLAR.txt` var. Başlıcaları: Purdue OWL (ters piramit), PRSA (basın bülteni girişi), Galtung ve Ruge (haber değerleri), Paul Graham ("Write Like You Talk", "Write Simply"), Digital.gov plain language rehberi, Wikipedia "Signs of AI writing", LinkedIn 2026 algoritma rehberleri (Cleverly, HyperClapper), PESO modeli (Gini Dietrich).
+## Lisans
+
+Kişisel kullanım, araştırma ve eğitim ücretsiz ([PolyForm Noncommercial 1.0.0](LICENSE)). Şirket ya da ajans işinde kullanmak için [COMMERCIAL.md](COMMERCIAL.md).
