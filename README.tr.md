@@ -20,8 +20,8 @@ Bir LinkedIn gönderimi kısaltırken metin robot gibi okunmaya başladı, asıl
 ## Kurulum
 
 ```powershell
-git clone --recurse-submodules https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri.git
-cd pr-ve-dogal-yazim-skilleri
+git clone --recurse-submodules https://github.com/FlyerFukas/pr-and-natural-writing-skills.git
+cd pr-and-natural-writing-skills
 powershell -ExecutionPolicy Bypass -File kur.ps1
 ```
 
@@ -31,7 +31,7 @@ powershell -ExecutionPolicy Bypass -File kur.ps1
 
 - [`pr-yazim`](pr-yazim/SKILL.md): hangi bilginin haber olduğunu seçer ve ilk satıra taşır. LinkedIn gönderisi, basın bülteni ve kısa duyuru şablonları var.
 - [`dogal-yazim`](dogal-yazim/SKILL.md): önce senin cümle uzunluğunu ve kelimelerini çıkarır, metni ona göre düzeltir.
-- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi): sonucu ölçer. Ayrı depoda, alt modül olarak gelir.
+- [`yz-iz-denetimi`](https://github.com/FlyerFukas/ai-writing-check): sonucu ölçer. Ayrı depoda, alt modül olarak gelir.
 - [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills): ikna psikolojisi ve etik sınırları. Bu da alt modül.
 
 ## Dayandığı kaynaklar

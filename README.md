@@ -1,4 +1,4 @@
-# pr-ve-dogal-yazim-skilleri
+# PR and Natural Writing Skills
 
 <p align="center">
   <img src=".github/kapak.gif" alt="The same LinkedIn post before and after: the news moves to the first line" width="100%">
@@ -28,8 +28,8 @@ I was shortening a LinkedIn post of mine and it began to read like a robot, with
 ## Install
 
 ```powershell
-git clone --recurse-submodules https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri.git
-cd pr-ve-dogal-yazim-skilleri
+git clone --recurse-submodules https://github.com/FlyerFukas/pr-and-natural-writing-skills.git
+cd pr-and-natural-writing-skills
 powershell -ExecutionPolicy Bypass -File kur.ps1
 ```
 
@@ -39,7 +39,7 @@ The script copies the folders into `%USERPROFILE%\.claude\skills\` and overwrite
 
 - [`pr-yazim`](pr-yazim/SKILL.md) picks the newsworthy fact and moves it to the top. It has templates for LinkedIn posts, press releases and short notices.
 - [`dogal-yazim`](dogal-yazim/SKILL.md) (natural writing) first studies your sentence length and word choice, then edits to match.
-- [`yz-iz-denetimi`](https://github.com/FlyerFukas/yz-iz-denetimi) measures signs of AI writing in the result. Submodule.
+- [`yz-iz-denetimi`](https://github.com/FlyerFukas/ai-writing-check) measures signs of AI writing in the result. Submodule.
 - [`commerce-digital-skills`](https://github.com/FlyerFukas/commerce-digital-skills) covers persuasion psychology and its ethical limits. Submodule.
 
 The skill files are written in Turkish. Sources are listed in the `KAYNAKLAR.txt` next to each skill.

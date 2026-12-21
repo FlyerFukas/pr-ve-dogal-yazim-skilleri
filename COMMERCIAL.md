@@ -7,7 +7,7 @@
 > *Free for personal, educational, research and nonprofit use. Any business or
 > commercial use requires a separate paid license.*
 
-pr-ve-dogal-yazim-skilleri deposundaki özgün metni **Furkan Akduman**'a aittir. Depo
+pr-and-natural-writing-skills deposundaki özgün metni **Furkan Akduman**'a aittir. Depo
 herkese açıktır; bu, yazılımın serbestçe ticarileştirilebileceği anlamına
 gelmez.
 
@@ -28,7 +28,7 @@ gelmez.
 
 ## İletişim
 
-- **GitHub:** [pr-ve-dogal-yazim-skilleri issues](https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri/issues)
+- **GitHub:** [pr-and-natural-writing-skills issues](https://github.com/FlyerFukas/pr-and-natural-writing-skills/issues)
 - **LinkedIn:** [linkedin.com/in/furkanakduman](https://www.linkedin.com/in/furkanakduman/) (gizli konular için doğrudan mesaj)
 
 ## Sorumluluk
