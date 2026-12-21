@@ -1,5 +1,9 @@
 # PR ve doğal yazım skill'leri
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Aynı LinkedIn gönderisinin öncesi ve sonrası: haber ilk satıra çıkıyor" width="100%">
+</p>
+
 **Duyuruyu en önemli haberle açan, bunu yaparken yazarın kendi sesini koruyan iki Claude Code skill'i. Türkçe metinler için yazıldı.** · [English](README.md)
 
 Bir LinkedIn gönderimi kısaltırken metin robot gibi okunmaya başladı, asıl haber de üçüncü paragrafta kalmıştı. Bu iki skill o gönderiden çıktı. Dört sürümün hepsi [ornek/](ornek/linkedin-msgsu-fanzin/) klasöründe duruyor, farkı kendin okuyabilirsin.
