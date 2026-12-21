@@ -1,7 +1,7 @@
 # pr-ve-dogal-yazim-skilleri
 
 <p align="center">
-  <img src=".github/kapak.png" alt="The same LinkedIn post before and after: the news moves to the first line" width="100%">
+  <img src=".github/kapak.gif" alt="The same LinkedIn post before and after: the news moves to the first line" width="100%">
 </p>
 
 <p align="center"><b>Two Claude Code skills for Turkish text: put the news first, keep the writer&#39;s own voice.</b></p>
